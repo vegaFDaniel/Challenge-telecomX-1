@@ -1,1 +1,43 @@
-zdgdg
+📊 Proyecto Telecom X – Análisis de Churn de Clientes
+📌 Propósito del análisis
+El objetivo de este proyecto es analizar la tasa de cancelación (churn) de los clientes de Telecom X, identificando los principales factores que influyen en la pérdida de usuarios.
+A partir del análisis exploratorio de datos (EDA) se busca generar insights clave que permitan a la empresa desarrollar estrategias de retención y optimizar la experiencia del cliente.
+
+Este trabajo forma parte del desafío interno de Telecom X y abarca:
+
+Extracción, transformación y carga (ETL) de datos desde una API.
+
+Limpieza y preparación de datos para su análisis.
+
+Creación de visualizaciones para detectar patrones y tendencias.
+
+Interpretación de resultados y generación de conclusiones y recomendaciones.
+
+🛠️ Tecnologías y librerías utilizadas
+Python 3
+
+Pandas
+
+NumPy
+
+Matplotlib
+
+Seaborn
+
+Plotly
+
+Requests
+
+📈 Principales hallazgos
+Determinadas modalidades de servicio, como fibra óptica sin servicios adicionales, presentan mayores tasas de cancelación.
+
+Los clientes con menor antigüedad tienen mayor probabilidad de cancelar.
+
+Algunos factores socio-demográficos, como no tener pareja o no tener dependientes, también muestran diferencias relevantes en la tasa de churn.
+
+🚀 Próximos pasos
+Desarrollar un modelo predictivo de churn.
+
+Probar estrategias de retención enfocadas en los segmentos de mayor riesgo.
+
+Realizar un análisis de costos-beneficios para acciones de fidelización.
